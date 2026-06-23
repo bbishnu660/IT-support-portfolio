@@ -1,0 +1,37 @@
+Service Desk Incident Report
+
+Ticket Number: INC-001101
+
+Issue:
+User unable to log into Microsoft Teams.
+
+User Information:
+Name: John Smith
+Department: Sales
+
+Troubleshooting Steps:
+
+1. Verified user account status.
+2. Checked internet connectivity.
+3. Confirmed Microsoft 365 service availability.
+4. Reset user password.
+5. Asked user to sign in again.
+6. Verified successful login.
+
+Actions Taken:
+- Password reset completed.
+- User account verified.
+- Teams access restored.
+
+Status:
+Resolved
+
+Resolution Time:
+15 Minutes
+
+Escalation Required:
+No
+
+Notes:
+User confirmed issue was resolved successfully.
+Ticket closed.

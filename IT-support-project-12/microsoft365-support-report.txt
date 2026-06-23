@@ -1,0 +1,37 @@
+Microsoft 365 Support Incident Report
+
+Ticket Number: INC-001202
+
+Issue:
+User unable to send or receive emails in Outlook.
+
+User Information:
+Name: Sarah Johnson
+Department: Finance
+
+Investigation:
+
+1. Verified Microsoft 365 account status.
+2. Confirmed Outlook license assignment.
+3. Checked internet connectivity.
+4. Tested Outlook Web Access.
+5. Recreated Outlook profile.
+6. Restarted Outlook application.
+
+Actions Taken:
+- Outlook profile recreated.
+- Mail synchronization restored.
+- User confirmed email functionality.
+
+Status:
+Resolved
+
+Resolution Time:
+20 Minutes
+
+Escalation Required:
+No
+
+Notes:
+User can successfully send and receive emails.
+Ticket closed successfully.

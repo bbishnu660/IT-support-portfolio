@@ -1,0 +1,44 @@
+Active Directory User Administration Report
+
+Ticket ID: 010
+
+Request:
+Create a new employee account and assign department access.
+
+User Details:
+Name: John Parker
+Department: Finance
+Username: jparker
+
+Actions Performed:
+
+1. Created user account.
+2. Assigned temporary password.
+3. Added user to Finance security group.
+4. Verified account status.
+5. Confirmed department access permissions.
+
+Administrative Tasks:
+
+- User account creation
+- Password assignment
+- Group membership management
+- Access verification
+
+Tools Simulated:
+
+- Active Directory Users and Computers
+- Group Policy Management
+- User Account Management
+
+Status:
+Completed
+
+Result:
+User account created successfully.
+Department permissions assigned.
+Access verified.
+
+Notes:
+User instructed to change password at first login.
+Ticket closed successfully.

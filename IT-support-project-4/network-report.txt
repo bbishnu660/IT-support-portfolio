@@ -1,0 +1,26 @@
+
+
+
+Network Troubleshooting Report
+
+Hostname:
+kali
+
+IP Address:
+Not recorded
+
+Internet Connectivity:
+Ping successful
+4 packets transmitted
+4 packets received
+0% packet loss
+Average response time: 66.238 ms
+
+DNS Resolution:
+google.com resolved successfully
+IPv4 Address: 216.58.204.174
+IPv6 Address: 2a00:1450:4003:811::200e
+Mail Server: smtp.google.com
+
+Open Ports:
+No listening ports detected

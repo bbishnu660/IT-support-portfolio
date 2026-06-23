@@ -1,0 +1,29 @@
+Software Installation and Troubleshooting Report
+
+Ticket ID: 007
+
+User:
+Marketing Department
+
+Issue:
+Firefox browser required installation and verification.
+
+Actions Taken:
+1. Verified software availability.
+2. Checked installed version.
+3. Confirmed application launches successfully.
+4. Verified internet connectivity through browser.
+5. Documented findings.
+
+Commands Used:
+firefox --version
+which firefox
+ping -c 4 google.com
+
+Status:
+Resolved
+
+Resolution Notes:
+Firefox verified as installed and operational.
+Internet access confirmed.
+No further action required.

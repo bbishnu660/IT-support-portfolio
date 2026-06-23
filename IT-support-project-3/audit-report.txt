@@ -1,0 +1,17 @@
+
+User Account Audit Report
+
+Username:
+bishnu
+
+User ID:
+uid=1000(bishnu) gid=1000(bishnu)
+
+Hostname:
+kali
+
+Operating System:
+Linux kali 6.11.2-amd64
+
+Current Directory:
+/home/bishnu/IT-support-project-3

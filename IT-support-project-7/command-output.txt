@@ -1,0 +1,41 @@
+System Monitoring Evidence
+
+1. Disk Usage
+Command: df -h
+
+Filesystem Size Used Avail Use% Mounted on
+/dev/sda1 80G 25G 51G 33% /
+
+2. Memory Usage
+Command: free -h
+
+total used free
+Mem: 3.8Gi 1.2Gi 2.0Gi
+Swap: 2.0Gi 0Gi 2.0Gi
+
+3. System Uptime
+Command: uptime
+
+System running normally with no issues detected.
+
+4. Running Processes
+Command: ps aux | head
+
+root 1 0.0 0.1 systemd
+root 500 0.0 0.1 dbus-daemon
+bishnu 1200 0.1 1.2 xfce4-session
+bishnu 1350 0.3 2.5 firefox
+bishnu 1500 0.0 0.3 bash
+
+Status:
+Completed
+
+Findings:
+- Disk usage reviewed.
+- Memory utilization reviewed.
+- System uptime verified.
+- Active processes reviewed.
+
+Recommendation:
+System operating normally.
+No immediate action required.

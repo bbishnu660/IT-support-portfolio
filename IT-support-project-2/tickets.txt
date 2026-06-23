@@ -1,0 +1,10 @@
+
+Ticket ID: 002
+User: bishnu
+Issues:can not connext to WI-FI
+Status:Open
+
+Ticket ID : 001
+User: john
+Issue: printer not working
+Status: Open

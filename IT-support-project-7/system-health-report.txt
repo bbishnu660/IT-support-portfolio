@@ -1,0 +1,33 @@
+System Health Check Report
+
+Ticket ID: 008
+
+Purpose:
+Perform a routine workstation health assessment.
+
+Checks Performed:
+
+1. Disk Usage
+Command: df -h
+
+2. Memory Usage
+Command: free -h
+
+3. System Uptime
+Command: uptime
+
+4. Running Processes
+Command: ps aux | head
+
+Status:
+Completed
+
+Findings:
+- Disk usage reviewed.
+- Memory utilization reviewed.
+- System uptime verified.
+- Active processes reviewed.
+
+Recommendation:
+System operating normally.
+No immediate action required.

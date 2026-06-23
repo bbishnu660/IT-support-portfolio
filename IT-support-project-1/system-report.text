@@ -1,0 +1,21 @@
+bishnu
+kali
+Linux kali 6.11.2-amd64 #1 SMP PREEMPT_DYNAMIC Kali 6.11.2-1kali1 (2024-10-15) x86_64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       702Mi       909Mi       5.0Mi       478Mi       1.2Gi
+Swap:          1.1Gi          0B       1.1Gi
+Filesystem      Size  Used Avail Use% Mounted on
+udev            907M     0  907M   0% /dev
+tmpfs           194M  1.2M  193M   1% /run
+/dev/sda1        19G  3.8G   14G  22% /
+tmpfs           969M  4.0K  969M   1% /dev/shm
+tmpfs           5.0M  8.0K  5.0M   1% /run/lock
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-udev-load-credentials.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-sysctl.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-tmpfiles-setup-dev-early.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-tmpfiles-setup-dev.service
+tmpfs           969M   28K  968M   1% /tmp
+tmpfs           1.0M     0  1.0M   0% /run/credentials/systemd-tmpfiles-setup.service
+tmpfs           1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           194M  112K  194M   1% /run/user/1000

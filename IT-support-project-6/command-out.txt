@@ -1,0 +1,13 @@
+Command Output Evidence
+
+whoami
+------
+bishnu
+
+id
+--
+uid=1000(bishnu) gid=1000(bishnu)
+
+passwd --help | head -5
+-----------------------
+Usage: passwd [pwr345-] [LOGIN]

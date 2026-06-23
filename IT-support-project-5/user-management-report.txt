@@ -1,0 +1,23 @@
+User Management Simulation Report
+
+Ticket ID: 005
+
+Request:
+Create a new user account for employee Sarah Smith.
+
+Actions Taken:
+1. Created user account.
+2. Assigned temporary password.
+3. Verified account creation.
+4. Confirmed user home directory creation.
+
+Commands Used:
+useradd
+passwd
+id
+
+Status:
+Completed
+
+Notes:
+User account successfully created and verified.

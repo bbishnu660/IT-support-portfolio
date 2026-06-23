@@ -1,0 +1,37 @@
+Help Desk Ticket Resolution Report
+
+Ticket ID: 009
+
+Issue Reported:
+User unable to access company shared folder.
+
+Priority:
+Medium
+
+Investigation:
+1. Verified user account status.
+2. Checked network connectivity.
+3. Confirmed shared folder availability.
+4. Reviewed user permissions.
+
+Actions Taken:
+1. Reconnected network share.
+2. Verified access permissions.
+3. Tested folder access.
+4. Confirmed issue resolved.
+
+Tools Used:
+ping
+ls
+id
+mount
+
+Status:
+Resolved
+
+Resolution:
+User successfully regained access to the shared folder.
+
+Notes:
+No further action required.
+Ticket closed.
